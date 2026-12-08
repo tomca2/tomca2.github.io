@@ -95,12 +95,16 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Inicio</span></a>
   </li>  
   <li class="nav-item">
+    <a class="nav-link" href="./cv.html"> 
+<span class="menu-text">CV</span></a>
+  </li>  
+  <li class="nav-item">
     <a class="nav-link" href="./docencia.qmd"> 
 <span class="menu-text">Docencia</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./investigación-Divulgación.qmd"> 
-<span class="menu-text">Investigación-Divulgación</span></a>
+    <a class="nav-link" href="./Repositorio.html"> 
+<span class="menu-text">Repositorio</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -168,6 +172,124 @@ ul.task-list li input[type="checkbox"] {
 </div>
 
 </main> <!-- /main -->
+
+
+<div id="navbar-clock" aria-label="Fecha y hora local">
+
+  Cargando fecha y hora...
+
+</div>
+
+
+
+<script>
+
+(function () {
+
+
+
+  function createClock() {
+
+
+
+    const navbar = document.querySelector(
+
+      ".navbar .navbar-container"
+
+    );
+
+
+
+    const clock = document.getElementById("navbar-clock");
+
+
+
+    if (!navbar || !clock) return;
+
+
+
+    // Colocar el reloj al extremo derecho del navbar
+
+    navbar.appendChild(clock);
+
+
+
+    function updateClock() {
+
+
+
+      const now = new Date();
+
+
+
+      const fecha = new Intl.DateTimeFormat("es-MX", {
+
+        timeZone: "America/Monterrey",
+
+        weekday: "long",
+
+        day: "numeric",
+
+        month: "long",
+
+        year: "numeric"
+
+      }).format(now);
+
+
+
+      const hora = new Intl.DateTimeFormat("es-MX", {
+
+        timeZone: "America/Monterrey",
+
+        hour: "2-digit",
+
+        minute: "2-digit",
+
+        second: "2-digit",
+
+        hourCycle: "h23"
+
+      }).format(now);
+
+
+
+      // Todo en una sola línea
+
+      clock.textContent = fecha + " | " + hora;
+
+    }
+
+
+
+    updateClock();
+
+
+
+    // Actualizar cada segundo
+
+    setInterval(updateClock, 1000);
+
+  }
+
+
+
+  if (document.readyState === "loading") {
+
+    document.addEventListener("DOMContentLoaded", createClock);
+
+  } else {
+
+    createClock();
+
+  }
+
+
+
+})();
+
+</script>
+
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";

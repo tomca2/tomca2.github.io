@@ -7,10 +7,12 @@ website:
     right:
       - text: Inicio
         href: index.qmd
+      - text: CV
+        href: cv.qmd
       - text: Docencia
         href: docencia.qmd
-      - text: Investigación-Divulgación
-        href: investigación-Divulgación.qmd
+      - text: Repositorio
+        href: Repositorio.qmd
 
 
 format:
@@ -20,6 +22,7 @@ format:
       - brand
     css: styles.css
     toc: true
+    include-after-body: clock.html
 
 
 
