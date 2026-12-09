@@ -204,6 +204,10 @@ p, li {
   }
 
   .profile-image {
-    flex: 0 0 auto;
+    order: -1;
+  }
+
+  .profile-text {
+    order:1;
   }
 }
