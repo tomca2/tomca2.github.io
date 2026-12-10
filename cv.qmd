@@ -30,18 +30,33 @@ format-links: false
 ```
 
 
+```{=typst}
+#align(center)[
+  #text(size: 18pt, weight: "bold")[Curriculum Vitae]
 
-::: {.text-center}
-## Curriculum Vitae
+  #v(12pt)
 
-![](images/perfil.jpg){width=30% fig-align="center"}
+  #image("images/perfil.jpg", width: 25%)
 
-## MC Tomás Felipe Cahuich Cahuich
-**Docente e investigador en Educación, Matemáticas y Estadística**
+  #v(10pt)
 
-[Universidad de Montemorelos](um.edu.mx) · [Correo electrónico](mailto:tomca@um.edu.mx) · [ORCID](https://orcid.org/0000-0002-3016-1433) · [Google Scholar](https://scholar.google.com/citations?hl=es&user=lmr55PMAAAAJ)
+  #text(size: 16pt, weight: "bold")[MC Tomás Felipe Cahuich Cahuich]
 
-:::
+  #v(5pt)
+
+  #text(size: 11pt)[Docente e investigador en Educación, Matemáticas y Estadística]
+
+  #v(8pt)
+
+  #text(size: 9pt)[
+    #link("https://um.edu.mx")[Universidad de Montemorelos]
+    · #link("mailto:tomca@um.edu.mx")[Correo electrónico]
+    · #link("https://orcid.org/0000-0002-3016-1433")[ORCID]
+    · #link("https://scholar.google.com/citations?hl=es&user=lmr55PMAAAAJ")[Google Scholar]
+  ]
+]
+```
+
 
 
 ## Perfil profesional

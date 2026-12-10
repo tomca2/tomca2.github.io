@@ -1,6 +1,6 @@
 
 ---
-title: "Tom Cahuich"
+title: ""
 ---
 
 ::: {.profile-layout}
@@ -29,17 +29,21 @@ Aquí encontrarás información sobre mis investigaciones, publicaciones, proyec
 
 <div class="profile-info">
 
-**Docente e investigador**
+<strong>Tom Cahuich<sup>2</sup></strong>
 
-[Universidad de Montemorelos](http://www.um.edu.mx)
+Docente e investigador
 
-[ORCID](https://orcid.org/0000-0002-3016-1433)
+<i class="bi bi-geo-alt-fill"></i> Montemorelos, Nuevo León, México
 
-[Google Scholar](https://scholar.google.com/citations?hl=es&user=lmr55PMAAAAJ)
+[<i class="bi bi-building"></i> Universidad de Montemorelos](http://www.um.edu.mx)
 
-[Correo electrónico](mailto:tomca@um.edu.mx)
+[<i class="bi bi-person-badge"></i> ORCID](https://orcid.org/0000-0002-3016-1433)
 
-[Currículum Vitae](cv.pdf)
+[<i class="bi bi-mortarboard-fill"></i> Google Scholar](https://scholar.google.com/citations?hl=es&user=lmr55PMAAAAJ)
+
+[<i class="bi bi-envelope-fill"></i> Correo electrónico](mailto:tomca@um.edu.mx)
+
+[<i class="bi bi-file-earmark-pdf"></i> Currículum Vitae](cv.pdf)
 
 </div>
 
