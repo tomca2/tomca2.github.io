@@ -5,23 +5,7 @@ title: ""
 
 ::: {.profile-layout}
 
-::: {.profile-text}
 
-Soy académico, docente e investigador interesado en la estadística, las matemáticas y la educación. Mi trayectoria académica y profesional se ha desarrollado en torno al estudio, la enseñanza y la aplicación de las matemáticas y los métodos estadísticos, campos que considero fundamentales para comprender, interpretar y transformar la realidad.
-
-Mi trabajo integra la investigación científica, la innovación educativa y el desarrollo del pensamiento analítico, procurando conectar el conocimiento con una perspectiva humana, cristiana y trascendente.
-
-Mis áreas de interés son:
-
-- Estadística y análisis de datos.
-- Matemáticas y educación.
-- Investigación y evaluación educativa.
-- Tecnología aplicada a la enseñanza.
-
-Aquí encontrarás información sobre mis investigaciones, publicaciones, proyectos, experiencias docentes y recursos educativos.
-
-
-:::
 
 ::: {.profile-image}
 
@@ -47,5 +31,28 @@ Docente e investigador
 
 </div>
 
+:::
+
+
+
+::: {.profile-text}
+
+Soy académico, docente e investigador interesado en la estadística, las matemáticas y la educación. Mi trayectoria académica y profesional se ha desarrollado en torno al estudio, la enseñanza y la aplicación de las matemáticas y los métodos estadísticos, campos que considero fundamentales para comprender, interpretar y transformar la realidad.
+
+Mi trabajo integra la investigación científica, la innovación educativa y el desarrollo del pensamiento analítico, procurando conectar el conocimiento con una perspectiva humana, cristiana y trascendente.
+
+Mis áreas de interés son:
+
+- Estadística y análisis de datos.
+- Matemáticas y educación.
+- Investigación y evaluación educativa.
+- Tecnología aplicada a la enseñanza.
+
+Aquí encontrarás información sobre mis investigaciones, publicaciones, proyectos, experiencias docentes y recursos educativos.
+
+:::
+
+
+:::
 
 
