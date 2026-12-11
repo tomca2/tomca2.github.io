@@ -1,5 +1,7 @@
 project:
   type: website
+  resources: 
+    - noticias/
 
 website:
   title: ""
@@ -11,8 +13,8 @@ website:
         href: cv.qmd
       - text: Docencia
         href: docencia.qmd
-      - text: Repositorio
-        href: Repositorio.qmd
+      - text: Panorama Académico
+        href: panorama.qmd
 
 
 format:

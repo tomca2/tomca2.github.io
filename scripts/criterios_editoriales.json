@@ -1,0 +1,133 @@
+
+{
+  "proyecto": {
+    "nombre": "Panorama Académico",
+    "identidad": "Conocimiento, investigación y pensamiento crítico desde una cosmovisión bíblico-cristiana adventista.",
+    "idioma_publicacion": "es",
+    "enfoque": "Divulgación académica con análisis bíblico-cristiano adventista"
+  },
+  "principios_editoriales": [
+    "Rigor académico",
+    "Veracidad",
+    "Relevancia",
+    "Pensamiento crítico",
+    "Cosmovisión bíblico-cristiana adventista",
+    "Responsabilidad comunicativa"
+  ],
+  "fundamentos": [
+    {
+      "id": "dios",
+      "nombre": "Dios",
+      "preguntas": [
+        "¿Qué concepción de Dios aparece en la noticia?",
+        "¿Qué implicaciones tiene para la comprensión de la creación y la relación de Dios con ella?"
+      ]
+    },
+    {
+      "id": "verdad",
+      "nombre": "Verdad",
+      "preguntas": [
+        "¿Cómo se construye y valida el conocimiento presentado?",
+        "¿Se distinguen los hechos, las hipótesis y las interpretaciones?"
+      ]
+    },
+    {
+      "id": "ser-humano",
+      "nombre": "Ser humano",
+      "preguntas": [
+        "¿Qué concepción de la naturaleza y dignidad humana se presenta?",
+        "¿Qué implicaciones tiene para la identidad, el desarrollo y el valor de la persona?"
+      ]
+    },
+    {
+      "id": "moralidad",
+      "nombre": "Moralidad",
+      "preguntas": [
+        "¿Qué principios éticos y valores están involucrados?",
+        "¿Qué responsabilidades y consecuencias morales plantea?"
+      ]
+    },
+    {
+      "id": "proposito",
+      "nombre": "Propósito",
+      "preguntas": [
+        "¿Qué visión del sentido de la vida y del futuro humano se plantea?",
+        "¿Qué propósito o finalidad atribuye al conocimiento y al desarrollo humano?"
+      ]
+    }
+  ],
+  "clasificacion_editorial": [
+    {
+      "id": "compatible",
+      "nombre": "Compatible",
+      "descripcion": "No se identifica una contradicción sustancial con los principios y creencias adventistas."
+    },
+    {
+      "id": "contextualizacion",
+      "nombre": "Requiere contextualización",
+      "descripcion": "Presenta interpretaciones o planteamientos que necesitan análisis y contextualización."
+    },
+    {
+      "id": "incompatible",
+      "nombre": "Incompatible",
+      "descripcion": "La tesis central presenta una contradicción sustancial con principios o creencias adventistas."
+    }
+  ],
+  "criterios_de_seleccion": [
+    "Confiabilidad de la fuente",
+    "Actualidad",
+    "Relevancia académica",
+    "Calidad de la evidencia",
+    "Claridad de los resultados",
+    "Importancia científica, educativa o social",
+    "Pertinencia para la categoría correspondiente"
+  ],
+  "estructura_noticia": [
+    "titulo",
+    "fecha",
+    "categoria",
+    "resumen",
+    "relevancia",
+    "perspectiva_biblico_cristiana",
+    "fundamentos_relacionados",
+    "clasificacion_editorial",
+    "fuente",
+    "idioma_fuente",
+    "url"
+  ],
+  "perspectiva_biblico_cristiana": {
+    "visible_en_cada_noticia": true,
+    "extension": "Breve",
+    "debe_incluir": [
+      "Relación justificada con el contenido de la noticia",
+      "Fundamento adventista pertinente",
+      "Reflexión crítica y equilibrada",
+      "Referencia bíblica cuando sea pertinente"
+    ],
+    "evitar": [
+      "Forzar conexiones doctrinales",
+      "Distorsionar resultados científicos",
+      "Presentar opiniones como hechos",
+      "Inventar referencias bíblicas",
+      "Exagerar contradicciones"
+    ]
+  },
+  "reglas_ia": {
+    "puede_traducir": true,
+    "puede_resumir": true,
+    "puede_identificar_argumentos": true,
+    "puede_sugerir_fundamentos": true,
+    "puede_proponer_reflexiones": true,
+    "puede_emitir_clasificacion_preliminar": true,
+    "puede_aprobar_publicacion": false,
+    "puede_publicar_sin_autorizacion": false,
+    "requiere_revision_humana": true
+  },
+  "publicacion": {
+    "requiere_aprobacion": true,
+    "idioma": "es",
+    "conservar_fuente_original": true,
+    "conservar_enlace_original": true,
+    "permitir_edicion_humana": true
+  }
+}

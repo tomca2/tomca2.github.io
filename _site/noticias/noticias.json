@@ -1,0 +1,117 @@
+
+{
+  "ultima_actualizacion": "10 de diciembre de 2026",
+  "noticias": [
+    {
+      "id": "ciencias-001",
+      "categoria": "Ciencias",
+      "titulo": "",
+      "fecha": "",
+      "resumen": "",
+      "relevancia": "",
+      "imagen": "",
+      "fuente": "",
+      "url": ""
+    },
+    {
+      "id": "ciencias-002",
+      "categoria": "Ciencias",
+      "titulo": "",
+      "fecha": "",
+      "resumen": "",
+      "relevancia": "",
+      "imagen": "",
+      "fuente": "",
+      "url": ""
+    },
+    {
+      "id": "educacion-001",
+      "categoria": "Educación y pedagogía",
+      "titulo": "",
+      "fecha": "",
+      "resumen": "",
+      "relevancia": "",
+      "imagen": "",
+      "fuente": "",
+      "url": ""
+    },
+    {
+      "id": "educacion-002",
+      "categoria": "Educación y pedagogía",
+      "titulo": "",
+      "fecha": "",
+      "resumen": "",
+      "relevancia": "",
+      "imagen": "",
+      "fuente": "",
+      "url": ""
+    },
+    {
+      "id": "investigacion-001",
+      "categoria": "Investigación y metodología",
+      "titulo": "",
+      "fecha": "",
+      "resumen": "",
+      "relevancia": "",
+      "imagen": "",
+      "fuente": "",
+      "url": ""
+    },
+    {
+      "id": "investigacion-002",
+      "categoria": "Investigación y metodología",
+      "titulo": "",
+      "fecha": "",
+      "resumen": "",
+      "relevancia": "",
+      "imagen": "",
+      "fuente": "",
+      "url": ""
+    },
+    {
+      "id": "inteligencia-artificial-001",
+      "categoria": "Inteligencia artificial",
+      "titulo": "La inteligencia artificial transforma los procesos educativos",
+      "fecha": "10 de diciembre de 2026",
+      "resumen": "La incorporación de herramientas de inteligencia artificial está abriendo nuevas posibilidades para personalizar el aprendizaje, apoyar la enseñanza y facilitar el análisis de información educativa.",
+      "relevancia": "Este desarrollo plantea nuevas oportunidades y desafíos para docentes, estudiantes e instituciones educativas.",
+      "imagen": "",
+      "fuente": "Noticia de prueba",
+      "url": "https://www.unesco.org/"
+    },
+    {
+      "id": "inteligencia-artificial-002",
+      "categoria": "Inteligencia artificial",
+      "titulo": "",
+      "fecha": "",
+      "resumen": "",
+      "relevancia": "",
+      "imagen": "",
+      "fuente": "",
+      "url": ""
+    },
+    {
+      "id": "matematicas-001",
+      "categoria": "Matemáticas",
+      "titulo": "",
+      "fecha": "",
+      "resumen": "",
+      "relevancia": "",
+      "imagen": "",
+      "fuente": "",
+      "url": ""
+    },
+    {
+      "id": "matematicas-002",
+      "categoria": "Matemáticas",
+      "titulo": "",
+      "fecha": "",
+      "resumen": "",
+      "relevancia": "",
+      "imagen": "",
+      "fuente": "",
+      "url": ""
+    }
+    
+  ]
+}

@@ -1,0 +1,199 @@
+
+---
+title: ""
+format:
+  html:
+    body-classes: panorama-page
+---
+
+<div class="panorama-header">
+  <div class="panorama-kicker">ACTUALIDAD · CONOCIMIENTO · INVESTIGACIÓN</div>
+
+  <h1>Panorama Académico</h1>
+
+  <p class="panorama-subtitle">
+    Una mirada a las ideas, investigaciones y descubrimientos
+    que están transformando el conocimiento.
+  </p>
+
+  <div class="panorama-meta">
+    <span>Ciencias</span>
+    <span>Educación</span>
+    <span>Investigación</span>
+    <span>Inteligencia Artificial</span>
+    <span>Matemáticas</span>
+  </div>
+</div>
+
+<div class="panorama-edition">
+  <span class="edition-label">BOLETÍN ACADÉMICO</span>
+  <span class="edition-frequency">Selección semanal</span>
+</div>
+
+<div id="panorama-noticias">
+  <p>Cargando noticias...</p>
+</div>
+
+<div class="panorama-closing">
+  <p>Conocimiento que transforma.</p>
+</div>
+
+<script>
+document.addEventListener("DOMContentLoaded", async function () {
+
+  const contenedor = document.getElementById("panorama-noticias");
+
+  const categorias = [
+    {
+      nombre: "Ciencias",
+      id: "ciencias",
+      clase: "news-science"
+    },{
+      nombre: "Educación y pedagogía",
+      id: "educacion",
+      clase: "news-education"
+    },
+    {
+      nombre: "Investigación y metodología",
+      id: "investigacion",
+      clase: "news-research"
+    },
+    {
+      nombre: "Inteligencia artificial",
+      id: "inteligencia-artificial",
+      clase: "news-ai"
+    },
+    {
+      nombre: "Matemáticas",
+      id: "matematicas",
+      clase: "news-math"
+    }
+    
+  ];
+
+  function crearElemento(etiqueta, clase, contenido) {
+    const elemento = document.createElement(etiqueta);
+    if (clase) elemento.className = clase;
+    if (contenido !== undefined) elemento.textContent = contenido;
+    return elemento;
+  }
+
+  try {
+    const respuesta = await fetch("noticias/noticias.json");
+
+    if (!respuesta.ok) {
+      throw new Error("No se pudo cargar el archivo de noticias.");
+    }
+
+    const datos = await respuesta.json();
+    contenedor.replaceChildren();
+
+    categorias.forEach(categoria => {
+
+      const noticias = datos.noticias.filter(noticia =>
+        noticia.categoria === categoria.nombre &&
+        noticia.titulo &&
+        noticia.url
+      );
+
+      if (noticias.length === 0) return;
+
+      const seccion = document.createElement("section");
+      seccion.className = "panorama-category";
+
+      const titulo = crearElemento("h2", "", categoria.nombre);
+      seccion.appendChild(titulo);
+
+      noticias.forEach(noticia => {
+
+        const tarjeta = document.createElement("article");
+        tarjeta.className = "news-card";
+
+        const imagenContenedor = document.createElement("div");
+        imagenContenedor.className =
+          "news-image " + categoria.clase;
+
+        if (noticia.imagen) {
+          const imagen = document.createElement("img");
+          imagen.src = noticia.imagen;
+          imagen.alt = noticia.titulo;
+          imagen.loading = "lazy";
+          imagenContenedor.appendChild(imagen);
+        }
+
+        tarjeta.appendChild(imagenContenedor);
+
+        const contenido = document.createElement("div");
+        contenido.className = "news-content";
+
+        contenido.appendChild(
+          crearElemento("div", "news-category", categoria.nombre)
+        );
+
+        contenido.appendChild(
+          crearElemento("h3", "", noticia.titulo)
+        );
+
+        if (noticia.fecha) {
+          contenido.appendChild(
+            crearElemento("p", "news-date", noticia.fecha)
+          );
+        }
+
+        if (noticia.resumen) {
+          contenido.appendChild(
+            crearElemento("p", "news-summary", noticia.resumen)
+          );
+        }
+
+        if (noticia.relevancia) {
+          const relevancia = crearElemento("p", "news-relevance");
+          const etiqueta = crearElemento("strong", "", "¿Por qué importa? ");
+          relevancia.appendChild(etiqueta);
+          relevancia.appendChild(document.createTextNode(noticia.relevancia));
+          contenido.appendChild(relevancia);
+        }
+
+        const pie = crearElemento("div", "news-footer");
+
+        if (noticia.fuente) {
+          pie.appendChild(
+            crearElemento("span", "news-source", noticia.fuente)
+          );
+        }
+
+        const enlace = document.createElement("a");
+        enlace.className = "news-link";
+        enlace.href = noticia.url;
+        enlace.target = "_blank";
+        enlace.rel = "noopener noreferrer";
+        enlace.textContent = "Leer noticia original →";
+
+        pie.appendChild(enlace);
+        contenido.appendChild(pie);
+
+        tarjeta.appendChild(contenido);
+        seccion.appendChild(tarjeta);
+      });
+
+      contenedor.appendChild(seccion);
+    });
+
+    if (!contenedor.hasChildNodes()) {
+      contenedor.appendChild(
+        crearElemento(
+          "p",
+          "panorama-empty",
+          "Estamos preparando la selección de noticias de esta semana."
+        )
+      );
+    }
+
+  } catch (error) {
+    console.error(error);
+    contenedor.textContent =
+      "No fue posible cargar las noticias. Verifica el archivo noticias/noticias.json.";
+  }
+
+});
+</script>

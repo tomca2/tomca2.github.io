@@ -1,0 +1,127 @@
+
+{
+  "categorias": [
+    {
+      "id": "educacion",
+      "nombre": "Educación y pedagogía",
+      "fuentes": [
+        {
+          "nombre": "UNESCO-UNEVOC",
+          "url": "https://connect.unevoc.unesco.org/unevoc_rss.xml",
+          "idioma": "en",
+          "prioridad": 1
+        },
+        {
+          "nombre": "Gaceta UNAM",
+          "url": "https://www.gaceta.unam.mx/feed/",
+          "idioma": "es",
+          "pais": "México",
+          "prioridad": 1
+        },
+        {
+          "nombre": "Conecta Tec",
+          "url": "https://conecta.tec.mx/es/rss.xml",
+          "idioma": "es",
+          "pais": "México",
+          "prioridad": 1
+        },
+        {
+          "nombre": "ANUIES",
+          "url": "https://www.anuies.mx/feed/",
+          "idioma": "es",
+          "pais": "México",
+          "prioridad": 1
+        }
+      ]
+    },
+    {
+      "id": "investigacion",
+      "nombre": "Investigación y metodología",
+      "fuentes": [
+        {
+          "nombre": "Nature",
+          "url": "https://www.nature.com/nature.rss",
+          "idioma": "en",
+          "prioridad": 1
+        },
+        {
+          "nombre": "Science",
+          "url": "https://www.science.org/rss/news_current.xml",
+          "idioma": "en",
+          "prioridad": 1
+        }
+      ]
+    },
+    {
+      "id": "matematicas",
+      "nombre": "Matemáticas",
+      "fuentes": [
+        {
+          "nombre": "arXiv Mathematics",
+          "url": "https://rss.arxiv.org/rss/math",
+          "idioma": "en",
+          "prioridad": 1
+        },
+        {
+          "nombre": "Mathematical Association of America",
+          "url": "https://maa.org/feed",
+          "idioma": "en",
+          "prioridad": 2
+        }
+      ]
+    },
+    {
+      "id": "ciencias",
+      "nombre": "Ciencias",
+      "fuentes": [
+        {
+          "nombre": "NASA",
+          "url": "https://www.nasa.gov/news-release/feed/",
+          "idioma": "en",
+          "prioridad": 1
+        },
+        {
+          "nombre": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/rss/all.xml",
+          "idioma": "en",
+          "prioridad": 1
+        },
+        {
+          "nombre": "Quanta Magazine",
+          "url": "https://www.quantamagazine.org/feed/",
+          "idioma": "en",
+          "pais": "Estados Unidos",
+          "prioridad": 1
+        }
+      ]
+    },
+    {
+      "id": "inteligencia-artificial",
+      "nombre": "Inteligencia Artificial",
+      "fuentes": [
+        {
+          "nombre": "OpenAI",
+          "url": "https://openai.com/news/rss.xml",
+          "idioma": "en",
+          "prioridad": 1
+        },
+        {
+          "nombre": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+          "idioma": "en",
+          "prioridad": 2
+        }
+      ]
+    }
+  ],
+  "configuracion": {
+    "frecuencia": "semanal",
+    "dia": "lunes",
+    "noticias_por_categoria": 2,
+    "idioma_publicacion": "es",
+    "traducir_todas_las_noticias": true,
+    "adaptacion_academica": true,
+    "conservar_enlace_original": true,
+    "requiere_aprobacion": true
+  }
+}
