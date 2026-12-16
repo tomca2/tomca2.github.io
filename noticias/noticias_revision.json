@@ -1,0 +1,3382 @@
+{
+  "fecha_actualizacion": "2026-12-11T17:26:31.444830+00:00",
+  "total_noticias": 211,
+  "noticias": [
+    {
+      "titulo_original": "How humpback whales beat the heat in tropical waters",
+      "enlace_original": "https://www.nature.com/articles/d41586-026-03995-z",
+      "fecha_publicacion": "2026-12-11T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.217514+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Briefing Chat: Live from the world’s biggest AI conference",
+      "enlace_original": "https://www.nature.com/articles/d41586-026-04071-2",
+      "fecha_publicacion": "2026-12-11T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.217583+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Three maths problems AI is yet to crack: ‘twin primes’, polynomials and well-behaved shapes",
+      "enlace_original": "https://www.nature.com/articles/d41586-026-03914-2",
+      "fecha_publicacion": "2026-12-11T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.217637+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "The last famous astronaut",
+      "enlace_original": "https://www.nature.com/articles/d41586-026-03530-0",
+      "fecha_publicacion": "2026-12-11T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.217682+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "‘Almost all important scientific discoveries will involve AI’: Anthropic co-founder on what’s coming",
+      "enlace_original": "https://www.nature.com/articles/d41586-026-04061-4",
+      "fecha_publicacion": "2026-12-11T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.217733+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "The maggot makes the Malbec",
+      "enlace_original": "https://www.nature.com/articles/d41586-026-03991-3",
+      "fecha_publicacion": "2026-12-10T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.217772+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "How to spot a sham scientific society — and protect your reputation",
+      "enlace_original": "https://www.nature.com/articles/d41586-026-03758-w",
+      "fecha_publicacion": "2026-12-10T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.217816+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "I work with an astronaut on Earth-bound research — perhaps you could, too",
+      "enlace_original": "https://www.nature.com/articles/d41586-026-04034-7",
+      "fecha_publicacion": "2026-12-10T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.217861+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "This ‘immortal’ jellyfish can escape death — now biologists know how",
+      "enlace_original": "https://www.nature.com/articles/d41586-026-04041-8",
+      "fecha_publicacion": "2026-12-10T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.217905+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "What’s a Nobel prize really worth?",
+      "enlace_original": "https://www.nature.com/articles/d41586-026-03850-1",
+      "fecha_publicacion": "2026-12-10T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.217946+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Know your Santa Claws from your ski jumps? Take Nature ’s festive science quiz",
+      "enlace_original": "https://www.nature.com/articles/d41586-026-03855-w",
+      "fecha_publicacion": "2026-12-10T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.217993+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "AI researchers’ big fear: being responsible for a technology they do not control",
+      "enlace_original": "https://www.nature.com/articles/d41586-026-04063-2",
+      "fecha_publicacion": "2026-12-10T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.218038+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Author Correction: Discovery of WRN inhibitor HRO761 with synthetic lethality in MSI cancers",
+      "enlace_original": "https://www.nature.com/articles/s41586-026-11471-x",
+      "fecha_publicacion": "2026-12-10T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.218116+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Brains co-opted by cancer can unleash damage across the body",
+      "enlace_original": "https://www.nature.com/articles/d41586-026-04009-8",
+      "fecha_publicacion": "2026-12-10T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.218156+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "What the world’s fastest growing bacteria are teaching biologists about evolution",
+      "enlace_original": "https://www.nature.com/articles/d41586-026-04030-x",
+      "fecha_publicacion": "2026-12-10T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.218199+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "New AlphaFold model maps hidden chemical signals in cells",
+      "enlace_original": "https://www.nature.com/articles/d41586-026-04042-7",
+      "fecha_publicacion": "2026-12-10T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.218239+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Author Correction: Food systems transformation would reshape global agriculture",
+      "enlace_original": "https://www.nature.com/articles/s41586-026-11529-w",
+      "fecha_publicacion": "2026-12-10T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.218327+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Cut marks and a smashed skull reveal evidence of ancient elephant butchery",
+      "enlace_original": "https://www.nature.com/articles/d41586-026-04029-4",
+      "fecha_publicacion": "2026-12-09T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.218370+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Breakthrough ‘metalens’ tech could transform medicine — and your phone",
+      "enlace_original": "https://www.nature.com/articles/d41586-026-03962-8",
+      "fecha_publicacion": "2026-12-09T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.218413+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "China is the global leader in clinical trials — and it’s changing what drugs get made",
+      "enlace_original": "https://www.nature.com/articles/d41586-026-03918-y",
+      "fecha_publicacion": "2026-12-09T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.218458+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Humanoid robots have achieved a surgical first — what comes next?",
+      "enlace_original": "https://www.nature.com/articles/d41586-026-03786-6",
+      "fecha_publicacion": "2026-12-09T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.218500+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Ancient DNA traces the origins of European dog breeds",
+      "enlace_original": "https://www.nature.com/articles/d41586-026-03619-6",
+      "fecha_publicacion": "2026-12-09T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.218541+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "These are the top wild creatures living in people’s homes",
+      "enlace_original": "https://www.nature.com/articles/d41586-026-03996-y",
+      "fecha_publicacion": "2026-12-09T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.218583+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "‘There’s a lot of fear’: inside the AI shake-up of computer-science education",
+      "enlace_original": "https://www.nature.com/articles/d41586-026-03956-6",
+      "fecha_publicacion": "2026-12-09T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.218626+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Daily briefing: How much water does AI really consume?",
+      "enlace_original": "https://www.nature.com/articles/d41586-026-04049-0",
+      "fecha_publicacion": "2026-12-09T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.218666+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Author Correction: Domain-alteration chimeras rewire oncogenic complexes in prostate cancer",
+      "enlace_original": "https://www.nature.com/articles/s41586-026-11492-6",
+      "fecha_publicacion": "2026-12-09T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.218742+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Global warming will weaken ocean currents — could this make Europe colder?",
+      "enlace_original": "https://www.nature.com/articles/d41586-026-03617-8",
+      "fecha_publicacion": "2026-12-09T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.218787+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Peak crisis for Cuban science as power cuts bite",
+      "enlace_original": "https://www.nature.com/articles/d41586-026-03457-6",
+      "fecha_publicacion": "2026-12-09T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.218827+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Sperm ‘scissors’ help explain why mitochondria don’t have dad’s DNA",
+      "enlace_original": "https://www.nature.com/articles/d41586-026-04004-z",
+      "fecha_publicacion": "2026-12-09T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.218870+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Breakthrough in self-assembly process could usher in next-generation displays",
+      "enlace_original": "https://www.nature.com/articles/d41586-026-03688-7",
+      "fecha_publicacion": "2026-12-09T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.218910+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "The Milky Way is blowing ‘superbubbles’ — vast map pinpoints dozens of them",
+      "enlace_original": "https://www.nature.com/articles/d41586-026-03997-x",
+      "fecha_publicacion": "2026-12-09T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.218953+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Quantum-photonic circuits made at chip size by combining materials",
+      "enlace_original": "https://www.nature.com/articles/d41586-026-03933-z",
+      "fecha_publicacion": "2026-12-09T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.218992+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "The Patch Man",
+      "enlace_original": "https://www.nature.com/articles/d41586-026-03528-8",
+      "fecha_publicacion": "2026-12-09T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.219029+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Elephant carcass sheds light on early human tool-making and diet",
+      "enlace_original": "https://www.nature.com/articles/d41586-026-03698-5",
+      "fecha_publicacion": "2026-12-09T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.219068+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Why some scientists leave the lab for finance",
+      "enlace_original": "https://www.nature.com/articles/d41586-026-03460-x",
+      "fecha_publicacion": "2026-12-09T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.219107+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "AI’s water use is colossal — scientists are now revealing just how big",
+      "enlace_original": "https://www.nature.com/articles/d41586-026-04017-8",
+      "fecha_publicacion": "2026-12-09T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.219150+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Superbubble breakout shapes the Milky Way and the Radcliffe Wave",
+      "enlace_original": "https://www.nature.com/articles/s41586-026-11364-z",
+      "fecha_publicacion": "2026-12-09T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.219199+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Lineages leading to European dog breeds diverged by the high Middle Ages",
+      "enlace_original": "https://www.nature.com/articles/s41586-026-11383-w",
+      "fecha_publicacion": "2026-12-09T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.219261+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Paralogue screens reveal RNF19A–RNF19B as redundant suppressors of tumour immunity",
+      "enlace_original": "https://www.nature.com/articles/s41586-026-11404-8",
+      "fecha_publicacion": "2026-12-09T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.219337+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Young donor extracellular vesicles enhance mRNA vaccination in aged mice",
+      "enlace_original": "https://www.nature.com/articles/s41586-026-11131-0",
+      "fecha_publicacion": "2026-12-09T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.219404+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Age-dependent cGAS–STING activation impairs microglial amyloid clearance",
+      "enlace_original": "https://www.nature.com/articles/s41586-026-11362-1",
+      "fecha_publicacion": "2026-12-09T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.219480+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Rapid global growth and intensification of dengue since 1990",
+      "enlace_original": "https://www.nature.com/articles/s41586-026-11419-1",
+      "fecha_publicacion": "2026-12-09T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.219542+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Perovskite/silicon tandem solar modules for automotive photovoltaics",
+      "enlace_original": "https://www.nature.com/articles/s41586-026-11296-8",
+      "fecha_publicacion": "2026-12-09T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.219595+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Microscopic light-emitting diode integration by fluidic self-assembly",
+      "enlace_original": "https://www.nature.com/articles/s41586-026-11402-w",
+      "fecha_publicacion": "2026-12-09T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.219638+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Collateral mutagenesis funnels varied DNA damage types into signature SBS5",
+      "enlace_original": "https://www.nature.com/articles/s41586-026-11407-5",
+      "fecha_publicacion": "2026-12-09T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.219677+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "The safety and scalability trade-off over 20 years of autonomous driving",
+      "enlace_original": "https://www.nature.com/articles/s41586-026-11374-x",
+      "fecha_publicacion": "2026-12-09T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.219719+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Diffusion-limited redox catalysis in covalently constrained protein interfaces",
+      "enlace_original": "https://www.nature.com/articles/s41586-026-11414-6",
+      "fecha_publicacion": "2026-12-09T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.219763+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "The oldest known elephant butchery event",
+      "enlace_original": "https://www.nature.com/articles/s41586-026-11386-7",
+      "fecha_publicacion": "2026-12-09T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.219820+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Phosphatidylethanolamine lipids secreted by CD8 + T cells mediate cytotoxic immunity",
+      "enlace_original": "https://www.nature.com/articles/s41586-026-11400-y",
+      "fecha_publicacion": "2026-12-09T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.219889+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "The contribution of animal pollinators to world crops",
+      "enlace_original": "https://www.nature.com/articles/s41586-026-11389-4",
+      "fecha_publicacion": "2026-12-09T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.219929+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Electric and magnetic multipoles in g -wave altermagnet CrSb",
+      "enlace_original": "https://www.nature.com/articles/s41586-026-11344-3",
+      "fecha_publicacion": "2026-12-09T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.219981+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Multiscale wrinkling and folding dynamics in epithelial shells",
+      "enlace_original": "https://www.nature.com/articles/s41586-026-11377-8",
+      "fecha_publicacion": "2026-12-09T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.220024+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Polo-like kinase 3 restricts HIV-1 translation in resting CD4 + T cells",
+      "enlace_original": "https://www.nature.com/articles/s41586-026-11412-8",
+      "fecha_publicacion": "2026-12-09T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.220075+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Trans -branching controls polyubiquitin chain signalling in DNA replication",
+      "enlace_original": "https://www.nature.com/articles/s41586-026-11384-9",
+      "fecha_publicacion": "2026-12-09T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.220120+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Ordered Pyrin inflammasome assembly is licensed by regulated condensation",
+      "enlace_original": "https://www.nature.com/articles/s41586-026-11408-4",
+      "fecha_publicacion": "2026-12-09T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.220166+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "FGF induces reversible oligodendrocyte disease states and myelin damage",
+      "enlace_original": "https://www.nature.com/articles/s41586-026-11415-5",
+      "fecha_publicacion": "2026-12-09T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.220219+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Attosecond interferometry of electron recollision in solutions",
+      "enlace_original": "https://www.nature.com/articles/s41586-026-11387-6",
+      "fecha_publicacion": "2026-12-09T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.220262+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Bridging the surgical gap in an FDA IDE transcontinental telesurgery trial",
+      "enlace_original": "https://www.nature.com/articles/s41586-026-11441-3",
+      "fecha_publicacion": "2026-12-09T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.220317+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Lipid kinase PI5P4Kγ suppresses dendritic cell-driven anti-tumour immunity",
+      "enlace_original": "https://www.nature.com/articles/s41586-026-11130-1",
+      "fecha_publicacion": "2026-12-09T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.220386+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "AMOC weakening unlikely to cool large parts of Europe in a warming climate",
+      "enlace_original": "https://www.nature.com/articles/s41586-026-11361-2",
+      "fecha_publicacion": "2026-12-09T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.220422+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Reaction-generated Zn 3 (OH) 3 –Cu interfaces for CO 2 hydrogenation to methanol",
+      "enlace_original": "https://www.nature.com/articles/s41586-026-11307-8",
+      "fecha_publicacion": "2026-12-09T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.220478+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Origin of Earth’s volatiles from mercury isotopes in Ryugu and Bennu",
+      "enlace_original": "https://www.nature.com/articles/s41586-026-11444-0",
+      "fecha_publicacion": "2026-12-09T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.220519+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Gene therapy improves phenotypes in a SHANK3 marmoset model of autism",
+      "enlace_original": "https://www.nature.com/articles/s41586-026-11397-4",
+      "fecha_publicacion": "2026-12-09T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.220575+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "High-temperature superconductivity in Nd 0.85 Sr 0.15 NiO 2 membranes under pressure",
+      "enlace_original": "https://www.nature.com/articles/s41586-026-11385-8",
+      "fecha_publicacion": "2026-12-09T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.220620+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Festive wishes from Nature",
+      "enlace_original": "https://www.nature.com/articles/d41586-026-03727-3",
+      "fecha_publicacion": "2026-12-08T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.220652+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Research careers should extend beyond university walls",
+      "enlace_original": "https://www.nature.com/articles/d41586-026-04008-9",
+      "fecha_publicacion": "2026-12-08T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.220689+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "We should plan for the possibility of AI suffering",
+      "enlace_original": "https://www.nature.com/articles/d41586-026-04006-x",
+      "fecha_publicacion": "2026-12-08T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.220722+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Seafood farms breed a boom in rivers’ drug-resistant microbes",
+      "enlace_original": "https://www.nature.com/articles/d41586-026-03923-1",
+      "fecha_publicacion": "2026-12-08T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.220757+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "One-step azetidine synthesis by C(sp 3 )–H amination of free amines",
+      "enlace_original": "https://www.nature.com/articles/s41586-026-11516-1",
+      "fecha_publicacion": "2026-12-08T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.220796+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Clinical guidelines should flag pivotal trials",
+      "enlace_original": "https://www.nature.com/articles/d41586-026-04007-w",
+      "fecha_publicacion": "2026-12-08T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.220829+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Found: supervolcano’s secret magma stash",
+      "enlace_original": "https://www.nature.com/articles/d41586-026-03983-3",
+      "fecha_publicacion": "2026-12-08T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.220861+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "AI should free workers, not overburden them",
+      "enlace_original": "https://www.nature.com/articles/d41586-026-04005-y",
+      "fecha_publicacion": "2026-12-08T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.220895+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "AI’s dangers were exposed in 2026 — but they are not inevitable",
+      "enlace_original": "https://www.nature.com/articles/d41586-026-03977-1",
+      "fecha_publicacion": "2026-12-08T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.220930+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "A universal log for medical AI",
+      "enlace_original": "https://www.nature.com/articles/s41586-026-11510-7",
+      "fecha_publicacion": "2026-12-08T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.221005+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "How to advance universal health coverage in the poorest countries",
+      "enlace_original": "https://www.nature.com/articles/d41586-026-03965-5",
+      "fecha_publicacion": "2026-12-08T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "Nature",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.221047+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Trigger for Earth’s greatest mass extinction may be buried in the mantle",
+      "enlace_original": "https://www.science.org/content/article/trigger-earth-s-greatest-mass-extinction-may-be-buried-mantle",
+      "fecha_publicacion": null,
+      "descripcion_original": "Mysterious blob of rock suggests how the massive volcanic eruptions behind the Great Dying came to pass",
+      "fuente": "Science",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.348095+00:00",
+      "motivos_revision": [
+        "Fecha ausente o inválida, o fecha futura"
+      ]
+    },
+    {
+      "titulo_original": "Many more victims of nuclear tests in French Polynesia set to receive compensation",
+      "enlace_original": "https://www.science.org/content/article/many-more-victims-nuclear-tests-french-polynesia-set-receive-compensation",
+      "fecha_publicacion": null,
+      "descripcion_original": "France reacts to investigation that found government underestimated radiation exposure",
+      "fuente": "Science",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.348138+00:00",
+      "motivos_revision": [
+        "Fecha ausente o inválida, o fecha futura"
+      ]
+    },
+    {
+      "titulo_original": "Can injections of mitochondria combat aging and disease? Bold idea faces skepticism",
+      "enlace_original": "https://www.science.org/content/article/can-injections-mitochondria-combat-aging-and-disease-bold-idea-faces-skepticism",
+      "fecha_publicacion": null,
+      "descripcion_original": "As transplants of cells’ energy generators draw investment and human trials, some warn the claims outpace the evidence",
+      "fuente": "Science",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.348173+00:00",
+      "motivos_revision": [
+        "Fecha ausente o inválida, o fecha futura"
+      ]
+    },
+    {
+      "titulo_original": "Dough! Blobs unearthed in the Amazon reveal residents made bread hundreds of years ago",
+      "enlace_original": "https://www.science.org/content/article/dough-blobs-unearthed-amazon-reveal-residents-made-bread-hundreds-years-ago",
+      "fecha_publicacion": null,
+      "descripcion_original": "Find reveals the history of breadmaking extends far beyond the Near East and the Mediterranean",
+      "fuente": "Science",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.348205+00:00",
+      "motivos_revision": [
+        "Fecha ausente o inválida, o fecha futura"
+      ]
+    },
+    {
+      "titulo_original": "Did the 1977 ‘Russian flu’ really kill 700,000 people?",
+      "enlace_original": "https://www.science.org/content/article/did-1977-russian-flu-really-kill-700-000-people",
+      "fecha_publicacion": null,
+      "descripcion_original": "Scientists likely caused the accidental release of an old virus, triggering a pandemic. But its widely cited death toll is wrong",
+      "fuente": "Science",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.348238+00:00",
+      "motivos_revision": [
+        "Fecha ausente o inválida, o fecha futura"
+      ]
+    },
+    {
+      "titulo_original": "Crackdown on flimsy health survey papers makes a dent",
+      "enlace_original": "https://www.science.org/content/article/crackdown-flimsy-health-survey-papers-makes-dent",
+      "fecha_publicacion": null,
+      "descripcion_original": "New policies at some journals to restrict use of U.S. survey data helped—but other publications saw an increase",
+      "fuente": "Science",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.348269+00:00",
+      "motivos_revision": [
+        "Fecha ausente o inválida, o fecha futura"
+      ]
+    },
+    {
+      "titulo_original": "Simple, cheap treatment cuts cholera risk in children",
+      "enlace_original": "https://www.science.org/content/article/simple-cheap-treatment-cuts-cholera-risk-children",
+      "fecha_publicacion": null,
+      "descripcion_original": "One dose of an antibiotic can prevent disease in kids who live with a newly diagnosed patient",
+      "fuente": "Science",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.348298+00:00",
+      "motivos_revision": [
+        "Fecha ausente o inválida, o fecha futura"
+      ]
+    },
+    {
+      "titulo_original": "New telescope data complicate search for life on Saturn’s moon",
+      "enlace_original": "https://www.science.org/content/article/new-telescope-data-complicate-search-life-saturn-s-moon",
+      "fecha_publicacion": null,
+      "descripcion_original": "Plumes at Enceladus may be evaporating surface ice, not ocean spray",
+      "fuente": "Science",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.348327+00:00",
+      "motivos_revision": [
+        "Fecha ausente o inválida, o fecha futura"
+      ]
+    },
+    {
+      "titulo_original": "Math teacher heads to Congress—with former students as part of his team",
+      "enlace_original": "https://www.science.org/content/article/math-teacher-heads-congress-former-students-part-his-team",
+      "fecha_publicacion": null,
+      "descripcion_original": "Democrat Jake Johnson inspired a generation of Minnesota students to work on his successful campaign",
+      "fuente": "Science",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.348358+00:00",
+      "motivos_revision": [
+        "Fecha ausente o inválida, o fecha futura"
+      ]
+    },
+    {
+      "titulo_original": "A new way to monitor the atmosphere takes flight",
+      "enlace_original": "https://www.science.org/content/article/new-way-monitor-atmosphere-takes-flight",
+      "fecha_publicacion": null,
+      "descripcion_original": "NOAA is attaching a sensor to commercial aircraft that could fill gaps in weather and climate observations",
+      "fuente": "Science",
+      "categoria_id": "investigacion",
+      "categoria": "Investigación y metodología",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:28.348387+00:00",
+      "motivos_revision": [
+        "Fecha ausente o inválida, o fecha futura"
+      ]
+    },
+    {
+      "titulo_original": "How iFood scales coding agents across 15,000 repositories",
+      "enlace_original": "https://openai.com/business/customer-stories/ifood",
+      "fecha_publicacion": "2026-11-24T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:30.975237+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Advancing computer-use agents for healthcare teams",
+      "enlace_original": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
+      "fecha_publicacion": "2026-11-16T06:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:30.976242+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Inside Genebench-Pro",
+      "enlace_original": "https://openai.com/index/genebench-pro/case-studies",
+      "fecha_publicacion": "2026-06-30T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:30.985880+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "GPT-5.5 Instant System Card",
+      "enlace_original": "https://openai.com/index/gpt-5-5-instant-system-card",
+      "fecha_publicacion": "2026-05-05T10:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:30.989183+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "GPT-5.5 System Card",
+      "enlace_original": "https://openai.com/index/gpt-5-5-system-card",
+      "fecha_publicacion": "2026-04-23T11:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:30.989753+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Rakuten fixes issues twice as fast with Codex",
+      "enlace_original": "https://openai.com/index/rakuten",
+      "fecha_publicacion": "2026-03-11T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:30.991988+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "GPT-5.4 Thinking System Card",
+      "enlace_original": "https://openai.com/index/gpt-5-4-thinking-system-card",
+      "fecha_publicacion": "2026-03-05T10:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:30.992257+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "GPT-5.3 Instant: Smoother, more useful everyday conversations",
+      "enlace_original": "https://openai.com/index/gpt-5-3-instant",
+      "fecha_publicacion": "2026-03-03T10:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:30.992522+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "GPT-5.3 Instant System Card",
+      "enlace_original": "https://openai.com/index/gpt-5-3-instant-system-card",
+      "fecha_publicacion": "2026-03-03T10:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:30.992547+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Addendum to GPT-5.2 System Card: GPT-5.2-Codex",
+      "enlace_original": "https://openai.com/index/gpt-5-2-codex-system-card",
+      "fecha_publicacion": "2025-12-18T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:30.995399+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Introducing Stargate UK",
+      "enlace_original": "https://openai.com/index/introducing-stargate-uk",
+      "fecha_publicacion": "2025-09-16T14:30:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.000148+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Announcing the OpenAI Learning Accelerator",
+      "enlace_original": "https://openai.com/global-affairs/learning-accelerator",
+      "fecha_publicacion": "2025-08-25T06:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.000849+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "How Amgen uses GPT-5",
+      "enlace_original": "https://openai.com/index/gpt-5-amgen",
+      "fecha_publicacion": "2025-08-07T00:00:00+00:00",
+      "descripcion_original": "Learn how Amgen uses GPT-5.",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.001218+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "How Cursor uses GPT-5",
+      "enlace_original": "https://openai.com/index/gpt-5-cursor",
+      "fecha_publicacion": "2025-08-07T00:00:00+00:00",
+      "descripcion_original": "Learn how Cursor uses GPT-5.",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.001312+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "OpenAI Deutschland",
+      "enlace_original": "https://openai.com/index/openai-deutschland",
+      "fecha_publicacion": "2025-05-22T23:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.003394+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "New tools and features in the Responses API",
+      "enlace_original": "https://openai.com/index/new-tools-and-features-in-the-responses-api",
+      "fecha_publicacion": "2025-05-21T08:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.003482+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Introducing Codex",
+      "enlace_original": "https://openai.com/index/introducing-codex",
+      "fecha_publicacion": "2025-05-16T08:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.003503+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Thinking with images",
+      "enlace_original": "https://openai.com/index/thinking-with-images",
+      "fecha_publicacion": "2025-04-16T10:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.004281+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "OpenAI Pioneers Program",
+      "enlace_original": "https://openai.com/index/openai-pioneers-program",
+      "fecha_publicacion": "2025-04-09T10:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.004542+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "New tools for building agents",
+      "enlace_original": "https://openai.com/index/new-tools-for-building-agents",
+      "fecha_publicacion": "2025-03-11T10:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.005284+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Disrupting malicious uses of AI",
+      "enlace_original": "https://openai.com/global-affairs/disrupting-malicious-uses-of-ai",
+      "fecha_publicacion": "2025-02-21T06:30:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.005605+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Sharing the latest Model Spec",
+      "enlace_original": "https://openai.com/index/sharing-the-latest-model-spec",
+      "fecha_publicacion": "2025-02-12T13:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.005804+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Catching halibut with ChatGPT",
+      "enlace_original": "https://openai.com/index/fishing-for-first-timers",
+      "fecha_publicacion": "2025-02-04T00:00:00+00:00",
+      "descripcion_original": "Using ChatGPT to catch halibut",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.005999+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Building a custom math tutor powered by ChatGPT",
+      "enlace_original": "https://openai.com/index/my-dog-the-math-tutor",
+      "fecha_publicacion": "2025-02-04T00:00:00+00:00",
+      "descripcion_original": "ChatGPT and personal tutoring",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.006026+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "OpenAI o3-mini",
+      "enlace_original": "https://openai.com/index/openai-o3-mini",
+      "fecha_publicacion": "2025-01-31T11:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.006353+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Computer-Using Agent",
+      "enlace_original": "https://openai.com/index/computer-using-agent",
+      "fecha_publicacion": "2025-01-23T10:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.006438+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Introducing Operator",
+      "enlace_original": "https://openai.com/index/introducing-operator",
+      "fecha_publicacion": "2025-01-23T10:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.006502+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Announcing The Stargate Project",
+      "enlace_original": "https://openai.com/index/announcing-the-stargate-project",
+      "fecha_publicacion": "2025-01-21T13:30:00+00:00",
+      "descripcion_original": "Announcing The Stargate Project",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.006584+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Put AI to work for your product team",
+      "enlace_original": "https://openai.com/index/put-ai-to-work-for-your-product-team",
+      "fecha_publicacion": "2024-12-09T00:00:00+00:00",
+      "descripcion_original": "Put AI to work for your product team",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.006972+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Introducing ChatGPT Pro",
+      "enlace_original": "https://openai.com/index/introducing-chatgpt-pro",
+      "fecha_publicacion": "2024-12-05T10:30:00+00:00",
+      "descripcion_original": "Broadening usage of frontier AI",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.007052+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "OpenAI en France",
+      "enlace_original": "https://openai.com/index/openai-en-france",
+      "fecha_publicacion": "2024-11-15T00:00:00+00:00",
+      "descripcion_original": "Our first office in continental Europe",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.007337+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Put AI to work for marketing teams",
+      "enlace_original": "https://openai.com/business/put-ai-to-work-for-marketing-teams",
+      "fecha_publicacion": "2024-10-31T00:00:00+00:00",
+      "descripcion_original": "Put AI to Work for Marketing Teams",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.007458+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Introducing canvas, a new way to write and code with ChatGPT.",
+      "enlace_original": "https://openai.com/index/introducing-canvas",
+      "fecha_publicacion": "2024-10-03T10:00:00+00:00",
+      "descripcion_original": "Introducing canvas",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.007726+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Introducing OpenAI o1",
+      "enlace_original": "https://openai.com/index/introducing-openai-o1-preview",
+      "fecha_publicacion": "2024-09-12T10:03:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.008521+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Learning to reason with LLMs",
+      "enlace_original": "https://openai.com/index/learning-to-reason-with-llms",
+      "fecha_publicacion": "2024-09-12T10:02:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.008543+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "OpenAI o1-mini",
+      "enlace_original": "https://openai.com/index/openai-o1-mini-advancing-cost-efficient-reasoning",
+      "fecha_publicacion": "2024-09-12T10:01:00+00:00",
+      "descripcion_original": "Advancing cost-efficient reasoning",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.008568+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "OpenAI o1 Contributions",
+      "enlace_original": "https://openai.com/openai-o1-contributions",
+      "fecha_publicacion": "2024-09-12T10:00:00+00:00",
+      "descripcion_original": "OpenAI o1 Contributions",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.008593+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Fine-tuning GPT-4o webinar",
+      "enlace_original": "https://openai.com/business/learn/fine-tuning-gpt-4o-webinar",
+      "fecha_publicacion": "2024-08-26T00:00:00+00:00",
+      "descripcion_original": "Fine-Tuning GPT-4o Webinar",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.008813+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "OpenAI partners with Condé Nast",
+      "enlace_original": "https://openai.com/index/conde-nast",
+      "fecha_publicacion": "2024-08-20T11:00:00+00:00",
+      "descripcion_original": "Condé Nast",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.008840+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Fine-tuning now available for GPT-4o",
+      "enlace_original": "https://openai.com/index/gpt-4o-fine-tuning",
+      "fecha_publicacion": "2024-08-20T10:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.008865+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Disrupting a covert Iranian influence operation",
+      "enlace_original": "https://openai.com/index/disrupting-a-covert-iranian-influence-operation",
+      "fecha_publicacion": "2024-08-16T11:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.008915+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "GPT-4o System Card",
+      "enlace_original": "https://openai.com/index/gpt-4o-system-card",
+      "fecha_publicacion": "2024-08-08T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.009106+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "GPT-4o mini: advancing cost-efficient intelligence",
+      "enlace_original": "https://openai.com/index/gpt-4o-mini-advancing-cost-efficient-intelligence",
+      "fecha_publicacion": "2024-07-18T10:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.009252+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "OpenAI acquires Rockset",
+      "enlace_original": "https://openai.com/index/openai-acquires-rockset",
+      "fecha_publicacion": "2024-06-21T08:00:00+00:00",
+      "descripcion_original": "OpenAI Acquires Rockset",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.009428+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Achieving 10x growth with agentic sales prospecting",
+      "enlace_original": "https://openai.com/index/clay",
+      "fecha_publicacion": "2024-06-18T07:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.009623+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Improving India’s critical care infrastructure",
+      "enlace_original": "https://openai.com/index/10bedicu",
+      "fecha_publicacion": "2024-06-06T10:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.009805+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "The Newsroom AI Catalyst: a global program with WAN-IFRA",
+      "enlace_original": "https://openai.com/index/newsroom-ai-catalyst-global-program-with-wan-ifra",
+      "fecha_publicacion": "2024-05-29T08:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.009988+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "OpenAI Board Forms Safety and Security Committee",
+      "enlace_original": "https://openai.com/index/openai-board-forms-safety-and-security-committee",
+      "fecha_publicacion": "2024-05-28T03:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.010095+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Ilya Sutskever to leave OpenAI, Jakub Pachocki announced as Chief Scientist",
+      "enlace_original": "https://openai.com/index/jakub-pachocki-announced-as-chief-scientist",
+      "fecha_publicacion": "2024-05-14T18:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.010322+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Introducing the Model Spec",
+      "enlace_original": "https://openai.com/index/introducing-the-model-spec",
+      "fecha_publicacion": "2024-05-08T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.010437+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Introducing ChatGPT and Whisper APIs",
+      "enlace_original": "https://openai.com/index/introducing-chatgpt-and-whisper-apis",
+      "fecha_publicacion": "2024-04-24T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.010828+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "OpenAI’s commitment to child safety: adopting safety by design principles",
+      "enlace_original": "https://openai.com/index/child-safety-adopting-sbd-principles",
+      "fecha_publicacion": "2024-04-23T00:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.010883+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Disrupting malicious uses of AI by state-affiliated threat actors",
+      "enlace_original": "https://openai.com/index/disrupting-malicious-uses-of-ai-by-state-affiliated-threat-actors",
+      "fecha_publicacion": "2024-02-14T08:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.011587+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "New embedding models and API updates",
+      "enlace_original": "https://openai.com/index/new-embedding-models-and-api-updates",
+      "fecha_publicacion": "2024-01-25T08:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.011694+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Introducing the GPT Store",
+      "enlace_original": "https://openai.com/index/introducing-the-gpt-store",
+      "fecha_publicacion": "2024-01-10T08:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.011808+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Practices for Governing Agentic AI Systems",
+      "enlace_original": "https://openai.com/index/practices-for-governing-agentic-ai-systems",
+      "fecha_publicacion": "2023-12-14T08:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.011949+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "OpenAI announces leadership transition",
+      "enlace_original": "https://openai.com/index/openai-announces-leadership-transition",
+      "fecha_publicacion": "2023-11-17T08:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.012097+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "DALL·E 3 system card",
+      "enlace_original": "https://openai.com/index/dall-e-3-system-card",
+      "fecha_publicacion": "2023-10-03T07:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.012387+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "ChatGPT can now see, hear, and speak",
+      "enlace_original": "https://openai.com/index/chatgpt-can-now-see-hear-and-speak",
+      "fecha_publicacion": "2023-09-25T07:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.012410+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "GPT-4V(ision) system card",
+      "enlace_original": "https://openai.com/index/gpt-4v-system-card",
+      "fecha_publicacion": "2023-09-25T07:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.012431+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "OpenAI acquires Global Illumination",
+      "enlace_original": "https://openai.com/index/openai-acquires-global-illumination",
+      "fecha_publicacion": "2023-08-16T07:00:00+00:00",
+      "descripcion_original": "The entire team has joined OpenAI.",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.012670+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Confidence-Building Measures for Artificial Intelligence: Workshop proceedings",
+      "enlace_original": "https://openai.com/index/confidence-building-measures-for-artificial-intelligence",
+      "fecha_publicacion": "2023-08-01T07:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.012725+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Frontier AI regulation: Managing emerging risks to public safety",
+      "enlace_original": "https://openai.com/index/frontier-ai-regulation",
+      "fecha_publicacion": "2023-07-06T07:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.012911+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "GPTs are GPTs: An early look at the labor market impact potential of large language models",
+      "enlace_original": "https://openai.com/index/gpts-are-gpts",
+      "fecha_publicacion": "2023-03-17T07:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.013390+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Point-E: A system for generating 3D point clouds from complex prompts",
+      "enlace_original": "https://openai.com/index/point-e",
+      "fecha_publicacion": "2022-12-16T08:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.013940+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Scaling laws for reward model overoptimization",
+      "enlace_original": "https://openai.com/index/scaling-laws-for-reward-model-overoptimization",
+      "fecha_publicacion": "2022-10-19T07:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.014087+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Efficient training of language models to fill in the middle",
+      "enlace_original": "https://openai.com/index/efficient-training-of-language-models-to-fill-in-the-middle",
+      "fecha_publicacion": "2022-07-28T07:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.014273+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "A hazard analysis framework for code synthesis large language models",
+      "enlace_original": "https://openai.com/index/a-hazard-analysis-framework-for-code-synthesis-large-language-models",
+      "fecha_publicacion": "2022-07-25T07:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.014297+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Evolution through large models",
+      "enlace_original": "https://openai.com/index/evolution-through-large-models",
+      "fecha_publicacion": "2022-06-17T07:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.014515+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Teaching models to express their uncertainty in words",
+      "enlace_original": "https://openai.com/index/teaching-models-to-express-their-uncertainty-in-words",
+      "fecha_publicacion": "2022-05-28T07:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.014647+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Hierarchical text-conditional image generation with CLIP latents",
+      "enlace_original": "https://openai.com/index/hierarchical-text-conditional-image-generation-with-clip-latents",
+      "fecha_publicacion": "2022-04-13T07:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.014768+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "A research agenda for assessing the economic impacts of code generation models",
+      "enlace_original": "https://openai.com/index/economic-impacts-research",
+      "fecha_publicacion": "2022-03-03T08:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.014865+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Text and code embeddings by contrastive pre-training",
+      "enlace_original": "https://openai.com/index/text-and-code-embeddings-by-contrastive-pre-training",
+      "fecha_publicacion": "2022-01-24T08:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.015056+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Customizing GPT-3 for your application",
+      "enlace_original": "https://openai.com/index/customizing-gpt-3",
+      "fecha_publicacion": "2021-12-14T08:00:00+00:00",
+      "descripcion_original": "Fine-tune with a single command.",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.015112+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "TruthfulQA: Measuring how models mimic human falsehoods",
+      "enlace_original": "https://openai.com/index/truthfulqa",
+      "fecha_publicacion": "2021-09-08T07:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.015292+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Evaluating large language models trained on code",
+      "enlace_original": "https://openai.com/index/evaluating-large-language-models-trained-on-code",
+      "fecha_publicacion": "2021-07-07T07:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.015386+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Understanding the capabilities, limitations, and societal impact of large language models",
+      "enlace_original": "https://openai.com/index/understanding-the-capabilities-limitations-and-societal-impact-of-large-language-models",
+      "fecha_publicacion": "2021-02-04T08:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.015588+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Generative language modeling for automated theorem proving",
+      "enlace_original": "https://openai.com/index/generative-language-modeling-for-automated-theorem-proving",
+      "fecha_publicacion": "2020-09-07T07:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.015773+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Language models are few-shot learners",
+      "enlace_original": "https://openai.com/index/language-models-are-few-shot-learners",
+      "fecha_publicacion": "2020-05-28T07:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.015960+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Scaling laws for neural language models",
+      "enlace_original": "https://openai.com/index/scaling-laws-for-neural-language-models",
+      "fecha_publicacion": "2020-01-23T08:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.016190+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Dota 2 with large scale deep reinforcement learning",
+      "enlace_original": "https://openai.com/index/dota-2-with-large-scale-deep-reinforcement-learning",
+      "fecha_publicacion": "2019-12-13T08:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.016217+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Benchmarking safe exploration in deep reinforcement learning",
+      "enlace_original": "https://openai.com/index/benchmarking-safe-exploration-in-deep-reinforcement-learning",
+      "fecha_publicacion": "2019-11-21T08:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.016348+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Transfer of adversarial robustness between perturbation types",
+      "enlace_original": "https://openai.com/index/transfer-of-adversarial-robustness-between-perturbation-types",
+      "fecha_publicacion": "2019-05-03T07:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.016935+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Computational limitations in robust classification and win-win results",
+      "enlace_original": "https://openai.com/index/computational-limitations-in-robust-classification-and-win-win-results",
+      "fecha_publicacion": "2019-02-04T08:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.017441+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Plan online, learn offline: Efficient learning and exploration via model-based control",
+      "enlace_original": "https://openai.com/index/plan-online-learn-offline",
+      "fecha_publicacion": "2018-11-05T08:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.017671+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "FFJORD: Free-form continuous dynamics for scalable reversible generative models",
+      "enlace_original": "https://openai.com/index/ffjord",
+      "fecha_publicacion": "2018-10-02T07:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.017847+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Large-scale study of curiosity-driven learning",
+      "enlace_original": "https://openai.com/index/large-scale-study-of-curiosity-driven-learning",
+      "fecha_publicacion": "2018-08-13T07:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.017932+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Variational option discovery algorithms",
+      "enlace_original": "https://openai.com/index/variational-option-discovery-algorithms",
+      "fecha_publicacion": "2018-07-26T07:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.018017+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Learning policy representations in multiagent systems",
+      "enlace_original": "https://openai.com/index/learning-policy-representations-in-multiagent-systems",
+      "fecha_publicacion": "2018-06-17T07:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.018245+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "GamePad: A learning environment for theorem proving",
+      "enlace_original": "https://openai.com/index/gamepad",
+      "fecha_publicacion": "2018-06-02T07:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.018318+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Gotta Learn Fast: A new benchmark for generalization in RL",
+      "enlace_original": "https://openai.com/index/gotta-learn-fast",
+      "fecha_publicacion": "2018-04-10T07:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.018540+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Variance reduction for policy gradient with action-dependent factorized baselines",
+      "enlace_original": "https://openai.com/index/variance-reduction-for-policy-gradient-with-action-dependent-factorized-baselines",
+      "fecha_publicacion": "2018-03-20T07:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.018592+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Improving GANs using optimal transport",
+      "enlace_original": "https://openai.com/index/improving-gans-using-optimal-transport",
+      "fecha_publicacion": "2018-03-15T07:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.018644+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "On first-order meta-learning algorithms",
+      "enlace_original": "https://openai.com/index/on-first-order-meta-learning-algorithms",
+      "fecha_publicacion": "2018-03-08T08:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.018667+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Some considerations on learning to explore via meta-reinforcement learning",
+      "enlace_original": "https://openai.com/index/some-considerations-on-learning-to-explore-via-meta-reinforcement-learning",
+      "fecha_publicacion": "2018-03-03T08:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.018808+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Multi-Goal Reinforcement Learning: Challenging robotics environments and request for research",
+      "enlace_original": "https://openai.com/index/multi-goal-reinforcement-learning",
+      "fecha_publicacion": "2018-02-26T08:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.018885+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Scaling Kubernetes to 2,500 nodes",
+      "enlace_original": "https://openai.com/index/scaling-kubernetes-to-2500-nodes",
+      "fecha_publicacion": "2018-01-18T08:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.019113+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Learning sparse neural networks through L₀ regularization",
+      "enlace_original": "https://openai.com/index/learning-sparse-neural-networks-through-l0-regularization",
+      "fecha_publicacion": "2017-12-04T08:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.019177+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Interpretable and pedagogical examples",
+      "enlace_original": "https://openai.com/index/interpretable-and-pedagogical-examples",
+      "fecha_publicacion": "2017-11-02T07:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.019199+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Sim-to-real transfer of robotic control with dynamics randomization",
+      "enlace_original": "https://openai.com/index/sim-to-real-transfer-of-robotic-control-with-dynamics-randomization",
+      "fecha_publicacion": "2017-10-18T07:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.019304+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Asymmetric actor critic for image-based robot learning",
+      "enlace_original": "https://openai.com/index/asymmetric-actor-critic-for-image-based-robot-learning",
+      "fecha_publicacion": "2017-10-18T07:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.019327+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Domain randomization and generative models for robotic grasping",
+      "enlace_original": "https://openai.com/index/domain-randomization-and-generative-models-for-robotic-grasping",
+      "fecha_publicacion": "2017-10-17T07:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.019350+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Nonlinear computation in deep linear networks",
+      "enlace_original": "https://openai.com/index/nonlinear-computation-in-deep-linear-networks",
+      "fecha_publicacion": "2017-09-29T07:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.019454+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Learning with opponent-learning awareness",
+      "enlace_original": "https://openai.com/index/learning-with-opponent-learning-awareness",
+      "fecha_publicacion": "2017-09-13T07:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.019515+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Hindsight Experience Replay",
+      "enlace_original": "https://openai.com/index/hindsight-experience-replay",
+      "fecha_publicacion": "2017-07-05T07:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.019838+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Teacher–student curriculum learning",
+      "enlace_original": "https://openai.com/index/teacher-student-curriculum-learning",
+      "fecha_publicacion": "2017-07-01T07:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.019861+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "UCB exploration via Q-ensembles",
+      "enlace_original": "https://openai.com/index/ucb-exploration-via-q-ensembles",
+      "fecha_publicacion": "2017-06-05T07:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.020013+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Equivalence between policy gradients and soft Q-learning",
+      "enlace_original": "https://openai.com/index/equivalence-between-policy-gradients-and-soft-q-learning",
+      "fecha_publicacion": "2017-04-21T07:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.020133+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Stochastic Neural Networks for hierarchical reinforcement learning",
+      "enlace_original": "https://openai.com/index/stochastic-neural-networks-for-hierarchical-reinforcement-learning",
+      "fecha_publicacion": "2017-04-10T07:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.020156+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "One-shot imitation learning",
+      "enlace_original": "https://openai.com/index/one-shot-imitation-learning",
+      "fecha_publicacion": "2017-03-21T07:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.020277+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Emergence of grounded compositional language in multi-agent populations",
+      "enlace_original": "https://openai.com/index/emergence-of-grounded-compositional-language-in-multi-agent-populations",
+      "fecha_publicacion": "2017-03-15T07:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.020358+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Prediction and control with temporal segment models",
+      "enlace_original": "https://openai.com/index/prediction-and-control-with-temporal-segment-models",
+      "fecha_publicacion": "2017-03-12T08:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.020383+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Third-person imitation learning",
+      "enlace_original": "https://openai.com/index/third-person-imitation-learning",
+      "fecha_publicacion": "2017-03-06T08:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.020404+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Adversarial attacks on neural network policies",
+      "enlace_original": "https://openai.com/index/adversarial-attacks-on-neural-network-policies",
+      "fecha_publicacion": "2017-02-08T08:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.020467+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "PixelCNN++: Improving the PixelCNN with discretized logistic mixture likelihood and other modifications",
+      "enlace_original": "https://openai.com/index/pixelcnn-plus-plus",
+      "fecha_publicacion": "2017-01-19T08:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.020523+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "#Exploration: A study of count-based exploration for deep reinforcement learning",
+      "enlace_original": "https://openai.com/index/exploration",
+      "fecha_publicacion": "2016-11-15T08:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.020639+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "On the quantitative analysis of decoder-based generative models",
+      "enlace_original": "https://openai.com/index/on-the-quantitative-analysis-of-decoder-based-generative-models",
+      "fecha_publicacion": "2016-11-14T08:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.020662+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "A connection between generative adversarial networks, inverse reinforcement learning, and energy-based models",
+      "enlace_original": "https://openai.com/index/a-connection-between-generative-adversarial-networks-inverse-reinforcement-learning-and-energy-based-models",
+      "fecha_publicacion": "2016-11-11T08:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.020686+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "RL²: Fast reinforcement learning via slow reinforcement learning",
+      "enlace_original": "https://openai.com/index/rl2",
+      "fecha_publicacion": "2016-11-09T08:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.020711+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Variational lossy autoencoder",
+      "enlace_original": "https://openai.com/index/variational-lossy-autoencoder",
+      "fecha_publicacion": "2016-11-08T08:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.020735+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Extensions and limitations of the neural GPU",
+      "enlace_original": "https://openai.com/index/extensions-and-limitations-of-the-neural-gpu",
+      "fecha_publicacion": "2016-11-02T07:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.020758+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Semi-supervised knowledge transfer for deep learning from private training data",
+      "enlace_original": "https://openai.com/index/semi-supervised-knowledge-transfer-for-deep-learning-from-private-training-data",
+      "fecha_publicacion": "2016-10-18T07:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.020781+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Transfer from simulation to real world through learning deep inverse dynamics model",
+      "enlace_original": "https://openai.com/index/transfer-from-simulation-to-real-world-through-learning-deep-inverse-dynamics-model",
+      "fecha_publicacion": "2016-10-11T07:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.020834+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Adversarial training methods for semi-supervised text classification",
+      "enlace_original": "https://openai.com/index/adversarial-training-methods-for-semi-supervised-text-classification",
+      "fecha_publicacion": "2016-05-25T07:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.021125+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Welcome, Pieter and Shivon!",
+      "enlace_original": "https://openai.com/index/welcome-pieter-and-shivon",
+      "fecha_publicacion": "2016-04-26T07:00:00+00:00",
+      "descripcion_original": "We have two more team updates.",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.021186+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    },
+    {
+      "titulo_original": "Weight normalization: A simple reparameterization to accelerate training of deep neural networks",
+      "enlace_original": "https://openai.com/index/weight-normalization",
+      "fecha_publicacion": "2016-02-25T08:00:00+00:00",
+      "descripcion_original": "",
+      "fuente": "OpenAI",
+      "categoria_id": "inteligencia-artificial",
+      "categoria": "Inteligencia Artificial",
+      "idioma_original": "en",
+      "pais": null,
+      "prioridad_fuente": 1,
+      "fecha_captura": "2026-12-11T17:26:31.021241+00:00",
+      "motivos_revision": [
+        "Descripción insuficiente"
+      ]
+    }
+  ]
+}
