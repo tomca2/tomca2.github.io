@@ -2,132 +2,331 @@
 {
   "proyecto": {
     "nombre": "Panorama Académico",
-    "identidad": "Conocimiento, investigación y pensamiento crítico desde una cosmovisión bíblico-cristiana adventista.",
+    "identidad": "Conocimiento, investigación y pensamiento crítico.",
     "idioma_publicacion": "es",
-    "enfoque": "Divulgación académica con análisis bíblico-cristiano adventista"
+    "enfoque": "Divulgación académica basada en información confiable, rigor científico y pensamiento crítico.",
+    "cosmovision": "Bíblico-cristiana adventista",
+    "uso_cosmovision": "Exclusivamente interno; no debe aparecer en las noticias publicadas."
   },
   "principios_editoriales": [
     "Rigor académico",
     "Veracidad",
     "Relevancia",
     "Pensamiento crítico",
-    "Cosmovisión bíblico-cristiana adventista",
-    "Responsabilidad comunicativa"
+    "Objetividad informativa",
+    "Responsabilidad comunicativa",
+    "Transparencia en el uso de fuentes",
+    "Respeto a la evidencia y sus limitaciones"
   ],
-  "fundamentos": [
+  "categorias": [
     {
-      "id": "dios",
-      "nombre": "Dios",
-      "preguntas": [
-        "¿Qué concepción de Dios aparece en la noticia?",
-        "¿Qué implicaciones tiene para la comprensión de la creación y la relación de Dios con ella?"
-      ]
+      "id": "educacion",
+      "nombre": "Educación y pedagogía"
     },
     {
-      "id": "verdad",
-      "nombre": "Verdad",
-      "preguntas": [
-        "¿Cómo se construye y valida el conocimiento presentado?",
-        "¿Se distinguen los hechos, las hipótesis y las interpretaciones?"
-      ]
+      "id": "investigacion",
+      "nombre": "Investigación y metodología"
     },
     {
-      "id": "ser-humano",
-      "nombre": "Ser humano",
-      "preguntas": [
-        "¿Qué concepción de la naturaleza y dignidad humana se presenta?",
-        "¿Qué implicaciones tiene para la identidad, el desarrollo y el valor de la persona?"
-      ]
+      "id": "matematicas",
+      "nombre": "Matemáticas"
     },
     {
-      "id": "moralidad",
-      "nombre": "Moralidad",
-      "preguntas": [
-        "¿Qué principios éticos y valores están involucrados?",
-        "¿Qué responsabilidades y consecuencias morales plantea?"
-      ]
+      "id": "ciencias",
+      "nombre": "Ciencias"
     },
     {
-      "id": "proposito",
-      "nombre": "Propósito",
-      "preguntas": [
-        "¿Qué visión del sentido de la vida y del futuro humano se plantea?",
-        "¿Qué propósito o finalidad atribuye al conocimiento y al desarrollo humano?"
-      ]
-    }
-  ],
-  "clasificacion_editorial": [
-    {
-      "id": "compatible",
-      "nombre": "Compatible",
-      "descripcion": "No se identifica una contradicción sustancial con los principios y creencias adventistas."
-    },
-    {
-      "id": "contextualizacion",
-      "nombre": "Requiere contextualización",
-      "descripcion": "Presenta interpretaciones o planteamientos que necesitan análisis y contextualización."
-    },
-    {
-      "id": "incompatible",
-      "nombre": "Incompatible",
-      "descripcion": "La tesis central presenta una contradicción sustancial con principios o creencias adventistas."
+      "id": "inteligencia-artificial",
+      "nombre": "Inteligencia artificial"
     }
   ],
   "criterios_de_seleccion": [
-    "Confiabilidad de la fuente",
-    "Actualidad",
+    "Confiabilidad y autoridad de la fuente",
+    "Actualidad de la información",
     "Relevancia académica",
-    "Calidad de la evidencia",
+    "Calidad y solidez de la evidencia",
     "Claridad de los resultados",
     "Importancia científica, educativa o social",
-    "Pertinencia para la categoría correspondiente"
+    "Pertinencia para la categoría correspondiente",
+    "Posibilidad de verificar la información original"
   ],
+  
+"evaluacion_editorial": {
+  "objetivo": "Determinar la pertinencia, confiabilidad y calidad académica de cada noticia para su posible publicación en Panorama Académico.",
+
+  "tipos_de_contenido": [
+    "investigacion_original",
+    "revision_cientifica",
+    "divulgacion_cientifica",
+    "noticia_institucional",
+    "comunicado",
+    "opinion",
+    "entrevista",
+    "otro"
+  ],
+
+  "dimensiones": [
+    {
+      "id": "confiabilidad",
+      "nombre": "Confiabilidad de la fuente",
+      "criterios": [
+        "Autoridad y trayectoria de la fuente.",
+        "Identificación de autores o institución responsable.",
+        "Posibilidad de consultar y verificar la fuente original."
+      ]
+    },
+    {
+      "id": "relevancia_academica",
+      "nombre": "Relevancia académica",
+      "criterios": [
+        "Aportación al conocimiento.",
+        "Interés para la educación, investigación, matemáticas o ciencias.",
+        "Importancia científica, educativa o social."
+      ]
+    },
+    {
+      "id": "calidad_evidencia",
+      "nombre": "Calidad de la evidencia",
+      "criterios": [
+        "Existencia de datos, resultados o documentación verificable.",
+        "Disponibilidad de información metodológica cuando corresponda.",
+        "Correspondencia entre la evidencia y las afirmaciones presentadas."
+      ]
+    },
+    {
+      "id": "claridad_rigor",
+      "nombre": "Claridad y rigor informativo",
+      "criterios": [
+        "Claridad de los resultados y conclusiones.",
+        "Correspondencia entre el titular y el contenido.",
+        "Distinción entre hechos, hipótesis, interpretaciones y opiniones.",
+        "Ausencia de afirmaciones sensacionalistas o exageradas."
+      ]
+    },
+    {
+      "id": "pertinencia_tematica",
+      "nombre": "Pertinencia temática",
+      "criterios": [
+        "Relación con alguna categoría de Panorama Académico.",
+        "Interés para el público académico.",
+        "Correspondencia entre el contenido y la categoría asignada."
+      ]
+    }
+  ],
+
+  "valoraciones": [
+    "cumple",
+    "parcial",
+    "no_cumple",
+    "no_verificable"
+  ],
+
+  "aspectos_adicionales": [
+    "Identificar el tipo de contenido.",
+    "Verificar la fuente original y la publicación científica cuando corresponda.",
+    "Examinar metodología, resultados y limitaciones cuando estén disponibles.",
+    "Distinguir hechos, resultados, hipótesis, interpretaciones y opiniones.",
+    "Comprobar que la adaptación al español conserve el sentido original."
+  ],
+
+  "estados": {
+    "seleccionada": "Cumple los criterios editoriales y puede avanzar a las siguientes etapas. No equivale a autorización de publicación.",
+    "requiere_revision": "Presenta información insuficiente, aspectos no verificables o dudas que requieren evaluación humana.",
+    "descartada": "Presenta problemas claros y suficientemente documentados de confiabilidad, pertinencia o rigor que justifican excluirla."
+  },
+
+  "reglas_de_decision": {
+    "seleccionada": [
+      "Las cinco dimensiones cuentan con información suficiente para su evaluación.",
+      "No existen incumplimientos críticos.",
+      "La noticia presenta pertinencia académica y confiabilidad."
+    ],
+    "requiere_revision": [
+      "Una o más dimensiones no pueden verificarse.",
+      "La descripción o el contenido disponible son insuficientes.",
+      "Existen dudas sobre la evidencia, el contexto o la interpretación.",
+      "Se necesita consultar el contenido original."
+    ],
+    "descartada": [
+      "La fuente presenta problemas graves y comprobables de confiabilidad.",
+      "El contenido carece claramente de pertinencia para las categorías del proyecto.",
+      "Las afirmaciones centrales son engañosas o contradicen de manera demostrable la evidencia presentada."
+    ]
+  },
+
+  "principios_de_evaluacion": [
+    "La ausencia de información no equivale automáticamente a falta de calidad.",
+    "No se debe descartar una noticia únicamente porque su descripción RSS sea breve.",
+    "La evaluación debe considerar el tipo de contenido y su naturaleza.",
+    "Una noticia institucional puede ser pertinente, aunque no constituya investigación original.",
+    "Las limitaciones metodológicas deben interpretarse según el tipo de publicación.",
+    "No se deben inventar datos, resultados ni conclusiones.",
+    "La falta de acceso al contenido original debe conducir a revisión, no a un descarte automático.",
+    "La evaluación automatizada es preliminar y no sustituye el juicio humano."
+  ],
+
+  "revision_humana": {
+    "obligatoria_antes_de_publicar": true,
+    "permitir_publicacion_automatica": false,
+    "conservar_justificacion_de_decision": true
+  }
+},
+  "criterios_de_redaccion": [
+    "Redactar todas las noticias en español.",
+    "Elaborar resúmenes originales, no traducciones literales.",
+    "Conservar el sentido y los resultados de la fuente original.",
+    "Distinguir hechos, resultados, hipótesis e interpretaciones.",
+    "Evitar titulares sensacionalistas.",
+    "No presentar opiniones como resultados científicos.",
+    "Indicar las limitaciones relevantes de los estudios.",
+    "Conservar el enlace a la fuente original.",
+    "Identificar el idioma original cuando corresponda.",
+    "No atribuir a una investigación conclusiones que no presenta."
+  ],
+  "analisis_interno_cosmovision": {
+    "objetivo": "Analizar internamente las ideas, afirmaciones e implicaciones de cada noticia desde la cosmovisión bíblico-cristiana adventista.",
+    "uso": "Exclusivamente interno",
+    "visible_en_publicacion": false,
+    "fundamentos": [
+      {
+        "id": "dios",
+        "nombre": "Dios",
+        "preguntas": [
+          "¿Qué concepción de Dios aparece en la noticia?",
+          "¿Qué implicaciones tiene para la comprensión de la creación y la relación de Dios con ella?",
+          "¿Se realizan afirmaciones sobre la existencia o inexistencia de Dios?"
+        ]
+      },
+      {
+        "id": "verdad",
+        "nombre": "Verdad",
+        "preguntas": [
+          "¿Cómo se construye y valida el conocimiento presentado?",
+          "¿Se distinguen los hechos, las hipótesis y las interpretaciones?",
+          "¿Qué límites tiene la evidencia presentada?",
+          "¿Qué relación existe entre el conocimiento científico y la revelación bíblica?"
+        ]
+      },
+      {
+        "id": "ser-humano",
+        "nombre": "Ser humano",
+        "preguntas": [
+          "¿Qué concepción de la naturaleza y dignidad humana se presenta?",
+          "¿Qué implicaciones tiene para la identidad, el desarrollo y el valor de la persona?",
+          "¿Cómo se comprende la responsabilidad humana ante los demás y la creación?"
+        ]
+      },
+      {
+        "id": "moralidad",
+        "nombre": "Moralidad",
+        "preguntas": [
+          "¿Qué principios éticos y valores están involucrados?",
+          "¿Qué responsabilidades y consecuencias morales plantea?",
+          "¿Qué implicaciones tiene para la libertad, la justicia y la responsabilidad individual y colectiva?"
+        ]
+      },
+      {
+        "id": "proposito",
+        "nombre": "Propósito",
+        "preguntas": [
+          "¿Qué visión del sentido de la vida y del futuro humano se plantea?",
+          "¿Qué propósito o finalidad atribuye al conocimiento y al desarrollo humano?",
+          "¿Qué implicaciones tiene para la esperanza y el destino de la humanidad?"
+        ]
+      }
+    ],
+    "clasificacion_preliminar": [
+      {
+        "id": "compatible",
+        "nombre": "Compatible",
+        "descripcion": "No se identifica una contradicción sustancial con los principios y creencias adventistas."
+      },
+      {
+        "id": "contextualizacion",
+        "nombre": "Requiere contextualización",
+        "descripcion": "Presenta interpretaciones, supuestos o planteamientos que requieren análisis y contextualización desde la cosmovisión bíblico-cristiana adventista."
+      },
+      {
+        "id": "incompatible",
+        "nombre": "Incompatible",
+        "descripcion": "La tesis central presenta una contradicción sustancial con principios o creencias adventistas."
+      }
+    ],
+    "reglas": [
+      "Analizar las afirmaciones reales de la noticia y no atribuirle ideas que no contiene.",
+      "No confundir una explicación científica con una afirmación metafísica o teológica.",
+      "No considerar incompatible una noticia únicamente porque utilice un marco científico distinto del religioso.",
+      "No forzar conexiones doctrinales cuando no sean pertinentes.",
+      "No distorsionar, ocultar ni seleccionar parcialmente resultados científicos.",
+      "Distinguir los resultados empíricos de las interpretaciones filosóficas y metafísicas.",
+      "Identificar los fundamentos relacionados únicamente cuando exista una justificación clara.",
+      "Reservar la clasificación incompatible para contradicciones sustanciales y centrales.",
+      "Registrar las dudas y los casos ambiguos para su revisión humana.",
+      "No utilizar la clasificación interna para modificar la información científica publicada."
+    ],
+    "resultado_interno": [
+      "fundamentos_relacionados",
+      "argumentos_identificados",
+      "posibles_tensiones",
+      "clasificacion_preliminar",
+      "justificacion",
+      "observaciones",
+      "requiere_revision_teologica"
+    ],
+    "revision_humana": {
+      "obligatoria": true,
+      "responsable_de_la_decision_final": "Revisor humano",
+      "ia_puede_emitir_juicio_teologico_definitivo": false
+    }
+  },
+  "adaptacion_linguistica": {
+    "idioma_publicacion": "es",
+    "traducir_todas_las_noticias": true,
+    "redactar_resumen_original": true,
+    "conservar_sentido_original": true,
+    "conservar_terminologia_academica": true,
+    "indicar_idioma_original_cuando_sea_pertinente": true,
+    "evitar_traducciones_que_alteren_las_afirmaciones": true
+  },
+  "reglas_ia": {
+    "puede_traducir": true,
+    "puede_resumir": true,
+    "puede_identificar_argumentos": true,
+    "puede_distinguir_tipos_de_evidencia": true,
+    "puede_sugerir_fundamentos": true,
+    "puede_identificar_posibles_tensiones": true,
+    "puede_proponer_reflexiones_internas": true,
+    "puede_emitir_clasificacion_preliminar": true,
+    "puede_emitir_juicio_teologico_definitivo": false,
+    "puede_aprobar_publicacion": false,
+    "puede_publicar_sin_autorizacion": false,
+    "requiere_revision_humana": true
+  },
   "estructura_noticia": [
     "titulo",
     "fecha",
     "categoria",
     "resumen",
     "relevancia",
-    "perspectiva_biblico_cristiana",
-    "fundamentos_relacionados",
-    "clasificacion_editorial",
     "fuente",
     "idioma_fuente",
     "url"
   ],
-  "perspectiva_biblico_cristiana": {
-    "visible_en_cada_noticia": true,
-    "extension": "Breve",
-    "debe_incluir": [
-      "Relación justificada con el contenido de la noticia",
-      "Fundamento adventista pertinente",
-      "Reflexión crítica y equilibrada",
-      "Referencia bíblica cuando sea pertinente"
-    ],
-    "evitar": [
-      "Forzar conexiones doctrinales",
-      "Distorsionar resultados científicos",
-      "Presentar opiniones como hechos",
-      "Inventar referencias bíblicas",
-      "Exagerar contradicciones"
-    ]
-  },
-  "reglas_ia": {
-    "puede_traducir": true,
-    "puede_resumir": true,
-    "puede_identificar_argumentos": true,
-    "puede_sugerir_fundamentos": true,
-    "puede_proponer_reflexiones": true,
-    "puede_emitir_clasificacion_preliminar": true,
-    "puede_aprobar_publicacion": false,
-    "puede_publicar_sin_autorizacion": false,
-    "requiere_revision_humana": true
-  },
   "publicacion": {
     "requiere_aprobacion": true,
     "idioma": "es",
     "conservar_fuente_original": true,
     "conservar_enlace_original": true,
-    "permitir_edicion_humana": true
+    "permitir_edicion_humana": true,
+    "mostrar_analisis_cosmovision": false,
+    "mostrar_clasificacion_interna": false,
+    "mostrar_reflexiones_biblicas": false
+  },
+  "configuracion": {
+    "frecuencia": "semanal",
+    "dia": "lunes",
+    "noticias_por_categoria": 2,
+    "numero_categorias": 5,
+    "fuentes_autorizadas": "Las fuentes registradas en fuentes.json"
   }
 }
